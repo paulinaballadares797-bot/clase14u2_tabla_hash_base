@@ -13,7 +13,17 @@ public class Main {
         System.out.println("Eliminar EST-101: " + directorio.eliminar("EST-101"));
 
         // TODO 5: Insertar 3 claves propias (por ejemplo matriculas o codigos de producto),
-        // mostrar la tabla actualizada, buscar 1 clave existente, buscar 1 inexistente
-        // y eliminar 1 registro verificando el resultado en consola.
+        directorio.insertar("EST-103", "Geovanny Rodriguez");
+        directorio.insertar("EST-104", "Paulina Balladares");
+        directorio.insertar("EST-106", "Silvia Sanchez");
+
+        System.out.println("\n--- Tabla actualizada ---");
+        directorio.mostrarTabla();
+
+        System.out.println("Buscar EST-104 (existe): " + directorio.buscar("EST-104"));
+        System.out.println("Buscar EST-200 (no existe): " + directorio.buscar("EST-200"));
+
+        System.out.println("Eliminar EST-106: " + directorio.eliminar("EST-106"));
+        System.out.println("Buscar EST-106 tras eliminar: " + directorio.buscar("EST-106"));
     }
 }
